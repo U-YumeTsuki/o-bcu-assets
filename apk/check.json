@@ -4,7 +4,7 @@
             "ver":"0.20.23",
             "CORE_VER":"0.7.22.0",
             "FORK_VER":15,
-            "desc":"Fix that one crash I think"
+            "desc":"Fix that one crash"
         },
         {
             "ver":"0.20.22",
